@@ -1,0 +1,1962 @@
+{
+  "/home/habib/workspace/Real-Estate-Website/admin/eslint.config.js": {
+    "mtime": 1783960912.5943558,
+    "ast_hash": "c1dcda7a981cf560adab28ff1f482e85",
+    "semantic_hash": "c1dcda7a981cf560adab28ff1f482e85"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/package.json": {
+    "mtime": 1783960912.5943558,
+    "ast_hash": "8f299749a89f42362a584ec7d68a919d",
+    "semantic_hash": "8f299749a89f42362a584ec7d68a919d"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/postcss.config.js": {
+    "mtime": 1783960912.5943558,
+    "ast_hash": "5b84f4567208c7c747079c0477373231",
+    "semantic_hash": "5b84f4567208c7c747079c0477373231"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/App.jsx": {
+    "mtime": 1783960912.5943558,
+    "ast_hash": "93b6ba8436ea7532ae39abe12bb59ccf",
+    "semantic_hash": "93b6ba8436ea7532ae39abe12bb59ccf"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/components/ActivityLogDetailModal.jsx": {
+    "mtime": 1783960912.5956867,
+    "ast_hash": "1e2145a4f661abcebb483fe3890423de",
+    "semantic_hash": "1e2145a4f661abcebb483fe3890423de"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/components/BanUserModal.jsx": {
+    "mtime": 1783960912.5959907,
+    "ast_hash": "0548b81ebc5410c7c8c6da7b67696a75",
+    "semantic_hash": "0548b81ebc5410c7c8c6da7b67696a75"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/components/BulkActionBar.jsx": {
+    "mtime": 1783960912.5959907,
+    "ast_hash": "4e57c487692d82a27824051387703fe0",
+    "semantic_hash": "4e57c487692d82a27824051387703fe0"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/components/ErrorFallback.jsx": {
+    "mtime": 1783960912.5959907,
+    "ast_hash": "d4138c42c408f25d77e592c00ebcc1fe",
+    "semantic_hash": "d4138c42c408f25d77e592c00ebcc1fe"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/components/Navbar.jsx": {
+    "mtime": 1783960912.5959907,
+    "ast_hash": "21e8ee5a9dfd8bca535aeb89143f3c76",
+    "semantic_hash": "21e8ee5a9dfd8bca535aeb89143f3c76"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/components/ProtectedRoute.jsx": {
+    "mtime": 1783960912.5959907,
+    "ast_hash": "49b3d33a7a5672166736f5bbfdd4b5d8",
+    "semantic_hash": "49b3d33a7a5672166736f5bbfdd4b5d8"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/components/Sidebar.jsx": {
+    "mtime": 1783960912.5959907,
+    "ast_hash": "15a53c989bb62eabc9b448744d6aef94",
+    "semantic_hash": "15a53c989bb62eabc9b448744d6aef94"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/components/SuspendUserModal.jsx": {
+    "mtime": 1783960912.5959907,
+    "ast_hash": "245b4ca19b7ad61f853efa50c1e0fb78",
+    "semantic_hash": "245b4ca19b7ad61f853efa50c1e0fb78"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/components/UserStatusBadge.jsx": {
+    "mtime": 1783960912.5959907,
+    "ast_hash": "8343cbd6c200ee69b99132c7b2766d95",
+    "semantic_hash": "8343cbd6c200ee69b99132c7b2766d95"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/components/login.jsx": {
+    "mtime": 1783960912.5959907,
+    "ast_hash": "391491a11cdc47de3b7fd8f90656472a",
+    "semantic_hash": "391491a11cdc47de3b7fd8f90656472a"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/config/constants.js": {
+    "mtime": 1783960912.5959907,
+    "ast_hash": "fcfa6cf4f7785156b2bb2c0cbd3be12f",
+    "semantic_hash": "fcfa6cf4f7785156b2bb2c0cbd3be12f"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/constants/amenities.js": {
+    "mtime": 1783960912.5959907,
+    "ast_hash": "3a27bb614e59fc9f4863684c872b6802",
+    "semantic_hash": "3a27bb614e59fc9f4863684c872b6802"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/contexts/AuthContext.jsx": {
+    "mtime": 1783960912.5959907,
+    "ast_hash": "33fc4c65249d9cf5ded20c4b5bce56db",
+    "semantic_hash": "33fc4c65249d9cf5ded20c4b5bce56db"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/hooks/useAuth.js": {
+    "mtime": 1783960912.5959907,
+    "ast_hash": "dfb8571d39b431c82c95f754b00d2b32",
+    "semantic_hash": "dfb8571d39b431c82c95f754b00d2b32"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/lib/utils.js": {
+    "mtime": 1783960912.5959907,
+    "ast_hash": "e5e13c8218df0c9f6d7835743b90d489",
+    "semantic_hash": "e5e13c8218df0c9f6d7835743b90d489"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/main.jsx": {
+    "mtime": 1783960912.5959907,
+    "ast_hash": "cb72008768926689767b46f4a3e3ab81",
+    "semantic_hash": "cb72008768926689767b46f4a3e3ab81"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/pages/AIModels.jsx": {
+    "mtime": 1783960912.5959907,
+    "ast_hash": "6fa95aa02f8f7b25a725d16acbae46c1",
+    "semantic_hash": "6fa95aa02f8f7b25a725d16acbae46c1"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/pages/ActivityLogs.jsx": {
+    "mtime": 1783960912.5963442,
+    "ast_hash": "b90381fd9d03ff773ccfdb3181906ea6",
+    "semantic_hash": "b90381fd9d03ff773ccfdb3181906ea6"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/pages/Add.jsx": {
+    "mtime": 1783960912.5963442,
+    "ast_hash": "2abe566b703e6a1083d48b22debb71c0",
+    "semantic_hash": "2abe566b703e6a1083d48b22debb71c0"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/pages/Appointments.jsx": {
+    "mtime": 1783960912.5963442,
+    "ast_hash": "98d5e5f8bedadd716ef12e089ce1fb61",
+    "semantic_hash": "98d5e5f8bedadd716ef12e089ce1fb61"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/pages/Dashboard.jsx": {
+    "mtime": 1783960912.5963442,
+    "ast_hash": "af044a8f3ed07b30d3cb3e29bd4a63b7",
+    "semantic_hash": "af044a8f3ed07b30d3cb3e29bd4a63b7"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/pages/List.jsx": {
+    "mtime": 1783960912.5963442,
+    "ast_hash": "c29c0c9148deb52e460e1c8c1eca9846",
+    "semantic_hash": "c29c0c9148deb52e460e1c8c1eca9846"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/pages/PendingListings.jsx": {
+    "mtime": 1783960912.5963442,
+    "ast_hash": "ccfc78703f5f2dcdaf2a37bc194d2d57",
+    "semantic_hash": "ccfc78703f5f2dcdaf2a37bc194d2d57"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/pages/Update.jsx": {
+    "mtime": 1783960912.5963442,
+    "ast_hash": "a9237cbd7d5a73f0d5a40ceba4ff8751",
+    "semantic_hash": "a9237cbd7d5a73f0d5a40ceba4ff8751"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/pages/UserDetails.jsx": {
+    "mtime": 1783960912.5963442,
+    "ast_hash": "722f4d22c5c888c9d03541c0a4e459f5",
+    "semantic_hash": "722f4d22c5c888c9d03541c0a4e459f5"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/pages/Users.jsx": {
+    "mtime": 1783960912.5973442,
+    "ast_hash": "f57a33a95921af83173238bc7ad886da",
+    "semantic_hash": "f57a33a95921af83173238bc7ad886da"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/services/apiClient.js": {
+    "mtime": 1783960912.5973442,
+    "ast_hash": "40af049b6cc4143f3a4b48c1b1220c4c",
+    "semantic_hash": "40af049b6cc4143f3a4b48c1b1220c4c"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/tailwind.config.js": {
+    "mtime": 1783960912.5973442,
+    "ast_hash": "bd3d078d0d490e2917897bdc3ccfd83b",
+    "semantic_hash": "bd3d078d0d490e2917897bdc3ccfd83b"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/vercel.json": {
+    "mtime": 1783960912.5973442,
+    "ast_hash": "18c53f05b16dde67cf728a657a43e557",
+    "semantic_hash": "18c53f05b16dde67cf728a657a43e557"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/vite.config.js": {
+    "mtime": 1783960912.5973442,
+    "ast_hash": "47f74cee95174cf789ce830484a81425",
+    "semantic_hash": "47f74cee95174cf789ce830484a81425"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/config/config.js": {
+    "mtime": 1783960912.5984285,
+    "ast_hash": "d45b2884a05a9a23f0a9c04192a90053",
+    "semantic_hash": "d45b2884a05a9a23f0a9c04192a90053"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/config/imagekit.js": {
+    "mtime": 1783960912.598636,
+    "ast_hash": "7ae4e795bbf46c958d1ab83904a98cd4",
+    "semantic_hash": "7ae4e795bbf46c958d1ab83904a98cd4"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/config/mongodb.js": {
+    "mtime": 1783960912.598636,
+    "ast_hash": "7d33689f7d0b4199d9c1da942a042f78",
+    "semantic_hash": "7d33689f7d0b4199d9c1da942a042f78"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/config/nodemailer.js": {
+    "mtime": 1783960912.598636,
+    "ast_hash": "80af098240237fefbd3ff07b628828a6",
+    "semantic_hash": "80af098240237fefbd3ff07b628828a6"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/controller/adminController.js": {
+    "mtime": 1783960912.598636,
+    "ast_hash": "1e7b4166d83edb539eb705fc052d3a3a",
+    "semantic_hash": "1e7b4166d83edb539eb705fc052d3a3a"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/controller/aiModelController.js": {
+    "mtime": 1783960912.5990527,
+    "ast_hash": "1d3c2efb00dc50fc4cf5ab805bfea076",
+    "semantic_hash": "1d3c2efb00dc50fc4cf5ab805bfea076"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/controller/appointmentController.js": {
+    "mtime": 1783960912.5990527,
+    "ast_hash": "f7ee0890755678f354130f2ae9d2c8fe",
+    "semantic_hash": "f7ee0890755678f354130f2ae9d2c8fe"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/controller/formController.js": {
+    "mtime": 1783960912.5990527,
+    "ast_hash": "71ee5a8934629eefcbd18a4cd95f0b69",
+    "semantic_hash": "71ee5a8934629eefcbd18a4cd95f0b69"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/controller/newsController.js": {
+    "mtime": 1783960912.5990527,
+    "ast_hash": "5882b6d5de07f9e1fc3ac6fc6b09a976",
+    "semantic_hash": "5882b6d5de07f9e1fc3ac6fc6b09a976"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/controller/productController.js": {
+    "mtime": 1783960912.5990527,
+    "ast_hash": "9eb424bac2d29af5df7b17a67f2efcd7",
+    "semantic_hash": "9eb424bac2d29af5df7b17a67f2efcd7"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/controller/propertyController.js": {
+    "mtime": 1783960912.5990527,
+    "ast_hash": "bb3de05ca92943963f1d89376f3dc0af",
+    "semantic_hash": "bb3de05ca92943963f1d89376f3dc0af"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/controller/userController.js": {
+    "mtime": 1783960912.5990527,
+    "ast_hash": "95813ad3d0dc734f07e2ff287db289d3",
+    "semantic_hash": "95813ad3d0dc734f07e2ff287db289d3"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/email.js": {
+    "mtime": 1783960912.5990527,
+    "ast_hash": "b6a1ce18131720703b99f796fd947ce4",
+    "semantic_hash": "b6a1ce18131720703b99f796fd947ce4"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/middleware/authMiddleware.js": {
+    "mtime": 1783960912.5990527,
+    "ast_hash": "b346eb3f14253b0451fd85205ed92984",
+    "semantic_hash": "b346eb3f14253b0451fd85205ed92984"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/middleware/multer.js": {
+    "mtime": 1783960912.599942,
+    "ast_hash": "68938dcaaa42d7b67625f0f44d26faa4",
+    "semantic_hash": "68938dcaaa42d7b67625f0f44d26faa4"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/middleware/rateLimitMiddleware.js": {
+    "mtime": 1783960912.599942,
+    "ast_hash": "4e2d4d3c100d8caeb3e679d76b0129d5",
+    "semantic_hash": "4e2d4d3c100d8caeb3e679d76b0129d5"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/middleware/requestIdMiddleware.js": {
+    "mtime": 1783960912.599942,
+    "ast_hash": "8c3a4363c605c4bb855737388f8dd61c",
+    "semantic_hash": "8c3a4363c605c4bb855737388f8dd61c"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/middleware/statsMiddleware.js": {
+    "mtime": 1783960912.599942,
+    "ast_hash": "000d3c62f8284a6b492dd8d93af1addf",
+    "semantic_hash": "000d3c62f8284a6b492dd8d93af1addf"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/middleware/transformRequest.js": {
+    "mtime": 1783960912.599942,
+    "ast_hash": "f65099e721bcff4021e285831f39d669",
+    "semantic_hash": "f65099e721bcff4021e285831f39d669"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/models/adminActivityLogModel.js": {
+    "mtime": 1783960912.599942,
+    "ast_hash": "ecdb584ca0b850c8d25e8a666348a831",
+    "semantic_hash": "ecdb584ca0b850c8d25e8a666348a831"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/models/aiModelModel.js": {
+    "mtime": 1783960912.6001678,
+    "ast_hash": "3e712b474004fccc662645e91de3790f",
+    "semantic_hash": "3e712b474004fccc662645e91de3790f"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/models/appointmentModel.js": {
+    "mtime": 1783960912.6001678,
+    "ast_hash": "3e4114eb2893f42d9659dc1654c01d86",
+    "semantic_hash": "3e4114eb2893f42d9659dc1654c01d86"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/models/formModel.js": {
+    "mtime": 1783960912.6001678,
+    "ast_hash": "d0b24b28768f5bbd9d7ce013bf43b23f",
+    "semantic_hash": "d0b24b28768f5bbd9d7ce013bf43b23f"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/models/newsModel.js": {
+    "mtime": 1783960912.6001678,
+    "ast_hash": "e7dafdadecce5848a14398aa98b228ae",
+    "semantic_hash": "e7dafdadecce5848a14398aa98b228ae"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/models/propertyModel.js": {
+    "mtime": 1783960912.6001678,
+    "ast_hash": "0d602e4ac5b456e8ceccabda232834d4",
+    "semantic_hash": "0d602e4ac5b456e8ceccabda232834d4"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/models/searchCacheModel.js": {
+    "mtime": 1783960912.6001678,
+    "ast_hash": "8a232c15bf0ff7e82e7bef3dd18dd71c",
+    "semantic_hash": "8a232c15bf0ff7e82e7bef3dd18dd71c"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/models/statsModel.js": {
+    "mtime": 1783960912.6001678,
+    "ast_hash": "b6cafbc76cbd1a02f063a8bc8562cc52",
+    "semantic_hash": "b6cafbc76cbd1a02f063a8bc8562cc52"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/models/trendsCacheModel.js": {
+    "mtime": 1783960912.6001678,
+    "ast_hash": "e6f050224254995766ad9937c01bfcb6",
+    "semantic_hash": "e6f050224254995766ad9937c01bfcb6"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/models/userModel.js": {
+    "mtime": 1783960912.6001678,
+    "ast_hash": "e640261471fddc522b0c1b47a103a2ea",
+    "semantic_hash": "e640261471fddc522b0c1b47a103a2ea"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/package.json": {
+    "mtime": 1783960912.6003442,
+    "ast_hash": "a7c2727adb459e3b4e6cdeba8c015cc5",
+    "semantic_hash": "a7c2727adb459e3b4e6cdeba8c015cc5"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/routes/adminRoutes.js": {
+    "mtime": 1783960912.6003442,
+    "ast_hash": "0cf392353f2ffd544b405734e36e3005",
+    "semantic_hash": "0cf392353f2ffd544b405734e36e3005"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/routes/appointmentRoutes.js": {
+    "mtime": 1783960912.601161,
+    "ast_hash": "c96b3b5915ce99f850869a1abad17a40",
+    "semantic_hash": "c96b3b5915ce99f850869a1abad17a40"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/routes/formRoutes.js": {
+    "mtime": 1783960912.601161,
+    "ast_hash": "28ea07a856c7f305358a5f62548da822",
+    "semantic_hash": "28ea07a856c7f305358a5f62548da822"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/routes/healthRoutes.js": {
+    "mtime": 1783960912.601161,
+    "ast_hash": "35ac0bdfc330c730996cad8f716214a6",
+    "semantic_hash": "35ac0bdfc330c730996cad8f716214a6"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/routes/newsRoutes.js": {
+    "mtime": 1783960912.601161,
+    "ast_hash": "a8c9f32809ed957e258fd172c8796980",
+    "semantic_hash": "a8c9f32809ed957e258fd172c8796980"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/routes/productRoutes.js": {
+    "mtime": 1783960912.601161,
+    "ast_hash": "b490f12c59765e630ab91e61b2522513",
+    "semantic_hash": "b490f12c59765e630ab91e61b2522513"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/routes/propertyRoutes.js": {
+    "mtime": 1783960912.601161,
+    "ast_hash": "efe3e427f92c243ab32719d6fbf9f5f8",
+    "semantic_hash": "efe3e427f92c243ab32719d6fbf9f5f8"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/routes/userRoutes.js": {
+    "mtime": 1783960912.601161,
+    "ast_hash": "448d28144e54bf0ce9f9e3ef9459a244",
+    "semantic_hash": "448d28144e54bf0ce9f9e3ef9459a244"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/scripts/createAdmin.js": {
+    "mtime": 1783960912.601161,
+    "ast_hash": "26f147a6aec5dc4162fe93c74d796135",
+    "semantic_hash": "26f147a6aec5dc4162fe93c74d796135"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/scripts/migrateAIModels.js": {
+    "mtime": 1783960912.6014676,
+    "ast_hash": "92f464e7bd44243a7ae6c64886eb54b4",
+    "semantic_hash": "92f464e7bd44243a7ae6c64886eb54b4"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/scripts/migrateUserStatus.js": {
+    "mtime": 1783960912.6014676,
+    "ast_hash": "027e43b694a106e81d0a71e7f8b24e57",
+    "semantic_hash": "027e43b694a106e81d0a71e7f8b24e57"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/server.js": {
+    "mtime": 1783960912.6014676,
+    "ast_hash": "13c3a797d7dc8724beacf2eaf20b873f",
+    "semantic_hash": "13c3a797d7dc8724beacf2eaf20b873f"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/serverweb.js": {
+    "mtime": 1783960912.6014676,
+    "ast_hash": "8470fd77f9b6662ec3ae1d4938036a76",
+    "semantic_hash": "8470fd77f9b6662ec3ae1d4938036a76"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/services/aiService.js": {
+    "mtime": 1783960912.6014676,
+    "ast_hash": "3f374274d715115220dc411cd675ba02",
+    "semantic_hash": "3f374274d715115220dc411cd675ba02"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/services/emailService.js": {
+    "mtime": 1783960912.6018977,
+    "ast_hash": "5c2a1b987a11d4b076dd4ebe9d148749",
+    "semantic_hash": "5c2a1b987a11d4b076dd4ebe9d148749"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/services/firecrawlService.js": {
+    "mtime": 1783960912.6018977,
+    "ast_hash": "89e00101e9305bc0110ef64740448b46",
+    "semantic_hash": "89e00101e9305bc0110ef64740448b46"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/services/llm/GitHubModelsProvider.js": {
+    "mtime": 1783960912.6018977,
+    "ast_hash": "99491dc01ef113056ddd12690159f617",
+    "semantic_hash": "99491dc01ef113056ddd12690159f617"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/services/llm/LLMProvider.js": {
+    "mtime": 1783960912.602289,
+    "ast_hash": "f83484ddecbfdbad424b8c118b8e160e",
+    "semantic_hash": "f83484ddecbfdbad424b8c118b8e160e"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/services/llm/LLMRouter.js": {
+    "mtime": 1783960912.602289,
+    "ast_hash": "177de3c935b08991d31291d92581ca4b",
+    "semantic_hash": "177de3c935b08991d31291d92581ca4b"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/services/llm/NvidiaNimProvider.js": {
+    "mtime": 1783960912.602289,
+    "ast_hash": "a274f120bf6cc960454070a0eea80ffe",
+    "semantic_hash": "a274f120bf6cc960454070a0eea80ffe"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/setup.sh": {
+    "mtime": 1783960912.602289,
+    "ast_hash": "0b21329d5e44d7b11e3ab42722aab73f",
+    "semantic_hash": "0b21329d5e44d7b11e3ab42722aab73f"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/test-import.mjs": {
+    "mtime": 1783960912.602289,
+    "ast_hash": "2f9f7323ec3db0b871b86be32a41c3d0",
+    "semantic_hash": "2f9f7323ec3db0b871b86be32a41c3d0"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/utils/activityLogger.js": {
+    "mtime": 1783960912.602289,
+    "ast_hash": "585256dbff64d9f482bb4c00d9c6bf97",
+    "semantic_hash": "585256dbff64d9f482bb4c00d9c6bf97"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/utils/autoUnsuspend.js": {
+    "mtime": 1783960912.6026297,
+    "ast_hash": "cbb19a2c57ce4fbd30252cf2675feb58",
+    "semantic_hash": "cbb19a2c57ce4fbd30252cf2675feb58"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/utils/banner.js": {
+    "mtime": 1783960912.6026297,
+    "ast_hash": "3dd49ecac71555237d22b7aad40f6136",
+    "semantic_hash": "3dd49ecac71555237d22b7aad40f6136"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/utils/circuitBreaker.js": {
+    "mtime": 1783960912.6026297,
+    "ast_hash": "8ecae71503d46bad63b04388b7422ad4",
+    "semantic_hash": "8ecae71503d46bad63b04388b7422ad4"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/utils/distributedRateLimiter.js": {
+    "mtime": 1783960912.6026297,
+    "ast_hash": "88e83eaf067712177c024d5bd0680ff4",
+    "semantic_hash": "88e83eaf067712177c024d5bd0680ff4"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/utils/emailValidation.js": {
+    "mtime": 1783960912.6026297,
+    "ast_hash": "dde80428050090003f32d6bfc54f29f0",
+    "semantic_hash": "dde80428050090003f32d6bfc54f29f0"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/utils/expireListings.js": {
+    "mtime": 1783960912.6026297,
+    "ast_hash": "581689d3f56b57490ebc5b3629b9d60c",
+    "semantic_hash": "581689d3f56b57490ebc5b3629b9d60c"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/utils/logger.js": {
+    "mtime": 1783960912.6026297,
+    "ast_hash": "c9a4b3941a366ae5313365ef949fc641",
+    "semantic_hash": "c9a4b3941a366ae5313365ef949fc641"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/utils/requestCoalescer.js": {
+    "mtime": 1783960912.6026297,
+    "ast_hash": "9f3d33b8c90c400a72e910625521cac1",
+    "semantic_hash": "9f3d33b8c90c400a72e910625521cac1"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/utils/validateAIResponse.js": {
+    "mtime": 1783960912.6026297,
+    "ast_hash": "e14d59801d5a835f5d9a184f75180cfd",
+    "semantic_hash": "e14d59801d5a835f5d9a184f75180cfd"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/vercel.json": {
+    "mtime": 1783960912.6026297,
+    "ast_hash": "1741c20e4f6b83493a22357d07a65fa1",
+    "semantic_hash": "1741c20e4f6b83493a22357d07a65fa1"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/assets/charts-bar-chart.tsx": {
+    "mtime": 1783960912.6035302,
+    "ast_hash": "f77c314f6d6d2b4034e40c2a73f9cf13",
+    "semantic_hash": "f77c314f6d6d2b4034e40c2a73f9cf13"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/assets/text-animations-typewriter.tsx": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "c924d22f206d9d2cf341ac895f673691",
+    "semantic_hash": "c924d22f206d9d2cf341ac895f673691"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/assets/text-animations-word-highlight.tsx": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "f81cfd35ae495452dcdb1f7e73794796",
+    "semantic_hash": "f81cfd35ae495452dcdb1f7e73794796"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/ui-ux-pro-max/scripts/core.py": {
+    "mtime": 1783960912.6073442,
+    "ast_hash": "50e4dec705c13cc69d328c15dfbed37b",
+    "semantic_hash": "50e4dec705c13cc69d328c15dfbed37b"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/ui-ux-pro-max/scripts/design_system.py": {
+    "mtime": 1783960912.6084785,
+    "ast_hash": "5b7a5311730aead50b242164e6f95858",
+    "semantic_hash": "5b7a5311730aead50b242164e6f95858"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/ui-ux-pro-max/scripts/search.py": {
+    "mtime": 1783960912.6084785,
+    "ast_hash": "8c7e35426fe8f6f3ed91e9dce0ed7af1",
+    "semantic_hash": "8c7e35426fe8f6f3ed91e9dce0ed7af1"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/api/sitemap.js": {
+    "mtime": 1783960912.6193442,
+    "ast_hash": "58c120489b93a5272fb635fb58a9bb1f",
+    "semantic_hash": "58c120489b93a5272fb635fb58a9bb1f"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/package.json": {
+    "mtime": 1783960912.6203442,
+    "ast_hash": "aa6b79b311dabcbb0e03b22c3bbe3a56",
+    "semantic_hash": "aa6b79b311dabcbb0e03b22c3bbe3a56"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/postcss.config.mjs": {
+    "mtime": 1783960912.6203442,
+    "ast_hash": "ed236affd433122e965a27640d696d98",
+    "semantic_hash": "ed236affd433122e965a27640d696d98"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/skills-lock.json": {
+    "mtime": 1783960912.6303442,
+    "ast_hash": "5d3610f1c880fa009bf1d354640c51f4",
+    "semantic_hash": "5d3610f1c880fa009bf1d354640c51f4"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/App.tsx": {
+    "mtime": 1783960912.631344,
+    "ast_hash": "0e1fa29d22df61acde7f08b0dba4bf52",
+    "semantic_hash": "0e1fa29d22df61acde7f08b0dba4bf52"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/about/AboutAISection.tsx": {
+    "mtime": 1783960912.6627197,
+    "ast_hash": "036e2df38e0369b99aee6c3be86349e1",
+    "semantic_hash": "036e2df38e0369b99aee6c3be86349e1"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/about/AboutCTASection.tsx": {
+    "mtime": 1783960912.6628177,
+    "ast_hash": "1d5d312c1486bf7a0d96c8a8235189bb",
+    "semantic_hash": "1d5d312c1486bf7a0d96c8a8235189bb"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/about/AboutHeritageSection.tsx": {
+    "mtime": 1783960912.6628177,
+    "ast_hash": "3721c8346d0c7344a1b4d51be7fc6700",
+    "semantic_hash": "3721c8346d0c7344a1b4d51be7fc6700"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/about/AboutHeroSection.tsx": {
+    "mtime": 1783960912.6628177,
+    "ast_hash": "c46a33f7835a7803e75dde12db16bca1",
+    "semantic_hash": "c46a33f7835a7803e75dde12db16bca1"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/about/AboutStatsSection.tsx": {
+    "mtime": 1783960912.6628177,
+    "ast_hash": "5a9b81730b5d308bd223d0b6e65f9d94",
+    "semantic_hash": "5a9b81730b5d308bd223d0b6e65f9d94"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/about/AboutValuesSection.tsx": {
+    "mtime": 1783960912.6628177,
+    "ast_hash": "dce5a1b9773cc843944561ba35f88a57",
+    "semantic_hash": "dce5a1b9773cc843944561ba35f88a57"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ai-hub/AIAnalysisPanel.tsx": {
+    "mtime": 1783960912.6628177,
+    "ast_hash": "44e060a4d647224f45218a8ddf4d77f6",
+    "semantic_hash": "44e060a4d647224f45218a8ddf4d77f6"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ai-hub/AIApiKeyModal.tsx": {
+    "mtime": 1783960912.6634054,
+    "ast_hash": "3f291a49293d5f62dacd8d45ee1e7213",
+    "semantic_hash": "3f291a49293d5f62dacd8d45ee1e7213"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ai-hub/AICTASection.tsx": {
+    "mtime": 1783960912.6634054,
+    "ast_hash": "2538c4ad45f5d6e1df25b99f47453bc1",
+    "semantic_hash": "2538c4ad45f5d6e1df25b99f47453bc1"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ai-hub/AIDeepDiveSection.tsx": {
+    "mtime": 1783960912.6634054,
+    "ast_hash": "fbcbc8e6df6e2f510bbd9b2020504c6c",
+    "semantic_hash": "fbcbc8e6df6e2f510bbd9b2020504c6c"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ai-hub/AIHeroSection.tsx": {
+    "mtime": 1783960912.6634054,
+    "ast_hash": "eaee29246119e947068dd0d3d4d676f1",
+    "semantic_hash": "eaee29246119e947068dd0d3d4d676f1"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ai-hub/AIInsightsSection.tsx": {
+    "mtime": 1783960912.6634054,
+    "ast_hash": "88e9be92b196d51ffa029c70d5c6a098",
+    "semantic_hash": "88e9be92b196d51ffa029c70d5c6a098"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ai-hub/AILocationTrends.tsx": {
+    "mtime": 1783960912.6634054,
+    "ast_hash": "12900700cf02e0afec9ba2dc91921a90",
+    "semantic_hash": "12900700cf02e0afec9ba2dc91921a90"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ai-hub/AISearchResults.tsx": {
+    "mtime": 1783960912.6634054,
+    "ast_hash": "0bcd4f3baf7ace5485993177bb5022c8",
+    "semantic_hash": "0bcd4f3baf7ace5485993177bb5022c8"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ai-hub/AITopMatchesSection.tsx": {
+    "mtime": 1783960912.6634054,
+    "ast_hash": "d5119b1bf35ce8d66563bfc55cc7a112",
+    "semantic_hash": "d5119b1bf35ce8d66563bfc55cc7a112"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/auth/AuthHeader.tsx": {
+    "mtime": 1783960912.6634054,
+    "ast_hash": "57f0fc9e48aecb8aa713ee7faa13b8b4",
+    "semantic_hash": "57f0fc9e48aecb8aa713ee7faa13b8b4"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/auth/SignInForm.tsx": {
+    "mtime": 1783960912.6640577,
+    "ast_hash": "4bf33e92ceb7f679dffd9ce85e42cd5d",
+    "semantic_hash": "4bf33e92ceb7f679dffd9ce85e42cd5d"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/auth/SignUpForm.tsx": {
+    "mtime": 1783960912.6640577,
+    "ast_hash": "497437edd54c884fde662b469e857456",
+    "semantic_hash": "497437edd54c884fde662b469e857456"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/auth/SocialLoginButtons.tsx": {
+    "mtime": 1783960912.6640577,
+    "ast_hash": "42461b034818c26c21422fd9e09ba94a",
+    "semantic_hash": "42461b034818c26c21422fd9e09ba94a"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/common/Footer.tsx": {
+    "mtime": 1783960912.6640577,
+    "ast_hash": "a9c74f9e00e49cc870c72a2b930e5225",
+    "semantic_hash": "a9c74f9e00e49cc870c72a2b930e5225"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/common/LoadingSpinner.tsx": {
+    "mtime": 1783960912.6642823,
+    "ast_hash": "aba7d4f3d8e8c4a89cdf864fe04305b2",
+    "semantic_hash": "aba7d4f3d8e8c4a89cdf864fe04305b2"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/common/LoadingState.tsx": {
+    "mtime": 1783960912.6642823,
+    "ast_hash": "7f562feb0eac37fadb33fbd076b0844e",
+    "semantic_hash": "7f562feb0eac37fadb33fbd076b0844e"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/common/Navbar.tsx": {
+    "mtime": 1783960912.6642823,
+    "ast_hash": "756ecc7be6236753855021d80a55e5d7",
+    "semantic_hash": "756ecc7be6236753855021d80a55e5d7"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/common/PageTransition.tsx": {
+    "mtime": 1783960912.6642823,
+    "ast_hash": "f3048973126850f924a2e6ecb5c450bf",
+    "semantic_hash": "f3048973126850f924a2e6ecb5c450bf"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/common/ScrollReveal.tsx": {
+    "mtime": 1783960912.6642823,
+    "ast_hash": "36bd105c54b75ecb4d16d100760c5a5a",
+    "semantic_hash": "36bd105c54b75ecb4d16d100760c5a5a"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/common/ScrollToTop.tsx": {
+    "mtime": 1783960912.6642823,
+    "ast_hash": "b72fd2f3122ba7c4883f4fa0d775e7d5",
+    "semantic_hash": "b72fd2f3122ba7c4883f4fa0d775e7d5"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/common/SimpleFooter.tsx": {
+    "mtime": 1783960912.6642823,
+    "ast_hash": "71424f5eed0ad5a2c6dd4a8ba864a400",
+    "semantic_hash": "71424f5eed0ad5a2c6dd4a8ba864a400"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/common/StructuredData.tsx": {
+    "mtime": 1783960912.6642823,
+    "ast_hash": "e06e8c7af24dfe5e28d06b89db7111cc",
+    "semantic_hash": "e06e8c7af24dfe5e28d06b89db7111cc"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/contact/ContactFormCard.tsx": {
+    "mtime": 1783960912.6642823,
+    "ast_hash": "04d03f4fc15610842803033e08b0ee8d",
+    "semantic_hash": "04d03f4fc15610842803033e08b0ee8d"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/contact/ContactHeroSection.tsx": {
+    "mtime": 1783960912.6646767,
+    "ast_hash": "18ff389d2e7a79f4ec34b843830ec34e",
+    "semantic_hash": "18ff389d2e7a79f4ec34b843830ec34e"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/contact/ContactInfoCards.tsx": {
+    "mtime": 1783960912.6646767,
+    "ast_hash": "71690da6a049b240824d3c20bba7d0ba",
+    "semantic_hash": "71690da6a049b240824d3c20bba7d0ba"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/contact/ContactMapSection.tsx": {
+    "mtime": 1783960912.6646767,
+    "ast_hash": "ab418834e4990367fd6b86605fb0caec",
+    "semantic_hash": "ab418834e4990367fd6b86605fb0caec"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/contact/FAQSection.tsx": {
+    "mtime": 1783960912.6646767,
+    "ast_hash": "2f0bffed98baf9d93bbe1269eba1fcad",
+    "semantic_hash": "2f0bffed98baf9d93bbe1269eba1fcad"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/contact/NewsletterBanner.tsx": {
+    "mtime": 1783960912.6646767,
+    "ast_hash": "b51e6f0a64a8887b367b3e7c86cbc1b8",
+    "semantic_hash": "b51e6f0a64a8887b367b3e7c86cbc1b8"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/contact/OtherWaysSection.tsx": {
+    "mtime": 1783960912.6646767,
+    "ast_hash": "1ab46b91c8dd45cbb6698066a520d666",
+    "semantic_hash": "1ab46b91c8dd45cbb6698066a520d666"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/figma/ImageWithFallback.tsx": {
+    "mtime": 1783960912.6646767,
+    "ast_hash": "9e3d50241dd9ce80b8b780eba8cd2af0",
+    "semantic_hash": "9e3d50241dd9ce80b8b780eba8cd2af0"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/home/AIIntelligenceSection.tsx": {
+    "mtime": 1783960912.6646767,
+    "ast_hash": "fab70ba67c91f4a727a46d2fabf98b31",
+    "semantic_hash": "fab70ba67c91f4a727a46d2fabf98b31"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/home/CTASection.tsx": {
+    "mtime": 1783960912.6650631,
+    "ast_hash": "0cfddd39ce11386b798603c46b925976",
+    "semantic_hash": "0cfddd39ce11386b798603c46b925976"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/home/CuratedListingsSection.tsx": {
+    "mtime": 1783960912.6650631,
+    "ast_hash": "5267295a4127135e26da5c16be693e10",
+    "semantic_hash": "5267295a4127135e26da5c16be693e10"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/home/HeroSection.tsx": {
+    "mtime": 1783960912.6650631,
+    "ast_hash": "5f0b3cf9271d268badfefc134fbfd644",
+    "semantic_hash": "5f0b3cf9271d268badfefc134fbfd644"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/home/ProcessSection.tsx": {
+    "mtime": 1783960912.6650631,
+    "ast_hash": "71d33096ad858f800e93082e07d7872c",
+    "semantic_hash": "71d33096ad858f800e93082e07d7872c"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/home/StatsSection.tsx": {
+    "mtime": 1783960912.6650631,
+    "ast_hash": "951266c5841be9cd252cb6cf217ce7ee",
+    "semantic_hash": "951266c5841be9cd252cb6cf217ce7ee"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/home/TestimonialsSection.tsx": {
+    "mtime": 1783960912.6650631,
+    "ast_hash": "85a4a0488fde4494e87afe54e6050f49",
+    "semantic_hash": "85a4a0488fde4494e87afe54e6050f49"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/home/TrustSignalsSection.tsx": {
+    "mtime": 1783960912.6650631,
+    "ast_hash": "045ea55be127e7e1396d44e14b528f0e",
+    "semantic_hash": "045ea55be127e7e1396d44e14b528f0e"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/properties/FilterBar.tsx": {
+    "mtime": 1783960912.6650631,
+    "ast_hash": "5b3904eb3be815ba566fc03a07ff25ed",
+    "semantic_hash": "5b3904eb3be815ba566fc03a07ff25ed"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/properties/FilterSidebar.tsx": {
+    "mtime": 1783960912.6655884,
+    "ast_hash": "07947a584029efed0281a8daa439e561",
+    "semantic_hash": "07947a584029efed0281a8daa439e561"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/properties/PropertiesGrid.tsx": {
+    "mtime": 1783960912.6655884,
+    "ast_hash": "1d2fb101cab7ab53bc4e9516af10d55c",
+    "semantic_hash": "1d2fb101cab7ab53bc4e9516af10d55c"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/properties/PropertiesHeader.tsx": {
+    "mtime": 1783960912.6655884,
+    "ast_hash": "0631a1588e6d9226aa2b9900182eae1c",
+    "semantic_hash": "0631a1588e6d9226aa2b9900182eae1c"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/properties/PropertyCard.tsx": {
+    "mtime": 1783960912.6655884,
+    "ast_hash": "3ff4edc58061885513ab74916df8d62b",
+    "semantic_hash": "3ff4edc58061885513ab74916df8d62b"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/property-details/PropertyAbout.tsx": {
+    "mtime": 1783960912.6655884,
+    "ast_hash": "39c8629e92ac02b804f85640526b1274",
+    "semantic_hash": "39c8629e92ac02b804f85640526b1274"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/property-details/PropertyAmenities.tsx": {
+    "mtime": 1783960912.665844,
+    "ast_hash": "9ca2333a7fc1e1892d324f8db428d559",
+    "semantic_hash": "9ca2333a7fc1e1892d324f8db428d559"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/property-details/PropertyBreadcrumb.tsx": {
+    "mtime": 1783960912.665844,
+    "ast_hash": "ab4fdc5c68f443be903e952603121f97",
+    "semantic_hash": "ab4fdc5c68f443be903e952603121f97"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/property-details/PropertyHeader.tsx": {
+    "mtime": 1783960912.665844,
+    "ast_hash": "1d3f386db59f6cccd34ba5ce28dbee7d",
+    "semantic_hash": "1d3f386db59f6cccd34ba5ce28dbee7d"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/property-details/PropertyHeroImage.tsx": {
+    "mtime": 1783960912.665844,
+    "ast_hash": "bd35bc70cdfe56640847c06c26045d53",
+    "semantic_hash": "bd35bc70cdfe56640847c06c26045d53"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/property-details/PropertyLocation.tsx": {
+    "mtime": 1783960912.665844,
+    "ast_hash": "ec2186797619097d8e4bba3b2afd4314",
+    "semantic_hash": "ec2186797619097d8e4bba3b2afd4314"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/property-details/ScheduleViewingCard.tsx": {
+    "mtime": 1783960912.665844,
+    "ast_hash": "2d21a3c9af1f1183d569616956fef770",
+    "semantic_hash": "2d21a3c9af1f1183d569616956fef770"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/property/PropertyCard.tsx": {
+    "mtime": 1783960912.665844,
+    "ast_hash": "f4533a7e325d0056e3caf925e1b016da",
+    "semantic_hash": "f4533a7e325d0056e3caf925e1b016da"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/accordion.tsx": {
+    "mtime": 1783960912.665844,
+    "ast_hash": "6ac8972bea8c72ef4531e7e939caffde",
+    "semantic_hash": "6ac8972bea8c72ef4531e7e939caffde"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/alert-dialog.tsx": {
+    "mtime": 1783960912.6662753,
+    "ast_hash": "bae17108fe0e26ee8ee04b6b499523f9",
+    "semantic_hash": "bae17108fe0e26ee8ee04b6b499523f9"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/alert.tsx": {
+    "mtime": 1783960912.6662753,
+    "ast_hash": "77dc96be09723e553d2096f30d6b5205",
+    "semantic_hash": "77dc96be09723e553d2096f30d6b5205"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/aspect-ratio.tsx": {
+    "mtime": 1783960912.6662753,
+    "ast_hash": "a9620dcbb14796aa5a3aeddab16e82ee",
+    "semantic_hash": "a9620dcbb14796aa5a3aeddab16e82ee"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/avatar.tsx": {
+    "mtime": 1783960912.6662753,
+    "ast_hash": "386ab38e62b7ce72f4581c80d529a664",
+    "semantic_hash": "386ab38e62b7ce72f4581c80d529a664"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/badge.tsx": {
+    "mtime": 1783960912.6662753,
+    "ast_hash": "55f636d5ddf4274d9fea3502e5a9c022",
+    "semantic_hash": "55f636d5ddf4274d9fea3502e5a9c022"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/breadcrumb.tsx": {
+    "mtime": 1783960912.6662753,
+    "ast_hash": "4570611e1d93766ec30603117802f6de",
+    "semantic_hash": "4570611e1d93766ec30603117802f6de"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/button.tsx": {
+    "mtime": 1783960912.6662753,
+    "ast_hash": "e41e66deb18e99f0c6adad0833b9bda3",
+    "semantic_hash": "e41e66deb18e99f0c6adad0833b9bda3"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/calendar.tsx": {
+    "mtime": 1783960912.6662753,
+    "ast_hash": "077793c68a5f734718c7bcd58dda66fa",
+    "semantic_hash": "077793c68a5f734718c7bcd58dda66fa"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/card.tsx": {
+    "mtime": 1783960912.6662753,
+    "ast_hash": "3636f7385a18e766d8e9703ade2f3c3a",
+    "semantic_hash": "3636f7385a18e766d8e9703ade2f3c3a"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/carousel.tsx": {
+    "mtime": 1783960912.6662753,
+    "ast_hash": "bef00edc73965b6879f05e02a16b7200",
+    "semantic_hash": "bef00edc73965b6879f05e02a16b7200"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/chart.tsx": {
+    "mtime": 1783960912.6662753,
+    "ast_hash": "c94a6e8f6ad29f8333c6edaa16d32f3f",
+    "semantic_hash": "c94a6e8f6ad29f8333c6edaa16d32f3f"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/checkbox.tsx": {
+    "mtime": 1783960912.6662753,
+    "ast_hash": "354612a01e307a2da96d684c55745365",
+    "semantic_hash": "354612a01e307a2da96d684c55745365"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/collapsible.tsx": {
+    "mtime": 1783960912.6662753,
+    "ast_hash": "a17e8aaee3747e28c4524f4114cf738b",
+    "semantic_hash": "a17e8aaee3747e28c4524f4114cf738b"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/command.tsx": {
+    "mtime": 1783960912.6662753,
+    "ast_hash": "c38148668ea03a2f8392e198d0c9ecce",
+    "semantic_hash": "c38148668ea03a2f8392e198d0c9ecce"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/context-menu.tsx": {
+    "mtime": 1783960912.6662753,
+    "ast_hash": "b36802510ef941608474813323320c92",
+    "semantic_hash": "b36802510ef941608474813323320c92"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/dialog.tsx": {
+    "mtime": 1783960912.6662753,
+    "ast_hash": "6d4ff3d2e3fabf0f08e1b7c9faef9579",
+    "semantic_hash": "6d4ff3d2e3fabf0f08e1b7c9faef9579"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/drawer.tsx": {
+    "mtime": 1783960912.6662753,
+    "ast_hash": "6ac1c53b510c868a3d515f3191c5bee0",
+    "semantic_hash": "6ac1c53b510c868a3d515f3191c5bee0"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/dropdown-menu.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "8e31a16de52ada1943b55c5ae9350c0d",
+    "semantic_hash": "8e31a16de52ada1943b55c5ae9350c0d"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/form.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "4dc1e43e7f987e87b0475436001d6f3f",
+    "semantic_hash": "4dc1e43e7f987e87b0475436001d6f3f"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/hover-card.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "a9025de8fb8c2c24abeb6585421d5e4f",
+    "semantic_hash": "a9025de8fb8c2c24abeb6585421d5e4f"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/input-otp.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "f1fc6b67e2487b74b378f039e2b179c7",
+    "semantic_hash": "f1fc6b67e2487b74b378f039e2b179c7"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/input.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "ee6a7da310ce684442534f9cc8665b15",
+    "semantic_hash": "ee6a7da310ce684442534f9cc8665b15"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/label.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "af1cc595d3044ec0c4d4acc377902324",
+    "semantic_hash": "af1cc595d3044ec0c4d4acc377902324"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/menubar.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "31e5133397eb7e90344279128046e4de",
+    "semantic_hash": "31e5133397eb7e90344279128046e4de"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/navigation-menu.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "7c66900fe49bd30c4dc2f72eb80c43ba",
+    "semantic_hash": "7c66900fe49bd30c4dc2f72eb80c43ba"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/pagination.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "83f28ea401172adc158d838acf2d70da",
+    "semantic_hash": "83f28ea401172adc158d838acf2d70da"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/popover.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "b88476f4b00f8e2e966f6635a7da73db",
+    "semantic_hash": "b88476f4b00f8e2e966f6635a7da73db"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/progress.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "6a06a31b6c44b9d05242aee0958d20bf",
+    "semantic_hash": "6a06a31b6c44b9d05242aee0958d20bf"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/radio-group.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "c71bac07acf79b524b3157c8474ab58b",
+    "semantic_hash": "c71bac07acf79b524b3157c8474ab58b"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/resizable.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "5653c1f9a08e003d0210371613d01e4a",
+    "semantic_hash": "5653c1f9a08e003d0210371613d01e4a"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/scroll-area.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "0dd2932f08c9b5bf29056f4b76f93f88",
+    "semantic_hash": "0dd2932f08c9b5bf29056f4b76f93f88"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/select.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "70792371f02d0595fb7562c4877d4fdd",
+    "semantic_hash": "70792371f02d0595fb7562c4877d4fdd"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/separator.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "6cd697e94e33b3000258b5c4190aeb0e",
+    "semantic_hash": "6cd697e94e33b3000258b5c4190aeb0e"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/sheet.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "13bf7e121139a02120b9f7045bf4b228",
+    "semantic_hash": "13bf7e121139a02120b9f7045bf4b228"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/sidebar.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "300fc58c94eb800fbe50834dd11f7574",
+    "semantic_hash": "300fc58c94eb800fbe50834dd11f7574"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/skeleton.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "f2b4a2e415b6c434154de7a28aaebbb4",
+    "semantic_hash": "f2b4a2e415b6c434154de7a28aaebbb4"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/slider.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "00636c645a8500f5078059f33fd91c79",
+    "semantic_hash": "00636c645a8500f5078059f33fd91c79"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/sonner.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "10d479040581a90e3957cedc170b58be",
+    "semantic_hash": "10d479040581a90e3957cedc170b58be"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/switch.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "6965f0c019db02983e22b6bf4e560bf8",
+    "semantic_hash": "6965f0c019db02983e22b6bf4e560bf8"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/table.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "001ceb1022a0312e1eb4133baa6dc83d",
+    "semantic_hash": "001ceb1022a0312e1eb4133baa6dc83d"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/tabs.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "dbb20d36250470a06b4aaf7662ff44d3",
+    "semantic_hash": "dbb20d36250470a06b4aaf7662ff44d3"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/textarea.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "7b1d8603f8bc4143f670ad2e50dae5bf",
+    "semantic_hash": "7b1d8603f8bc4143f670ad2e50dae5bf"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/toggle-group.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "dae00da8846531bbf8275720dbb756cc",
+    "semantic_hash": "dae00da8846531bbf8275720dbb756cc"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/toggle.tsx": {
+    "mtime": 1783960912.6663437,
+    "ast_hash": "f3be0f749b20f0be6ea84414dafdbd39",
+    "semantic_hash": "f3be0f749b20f0be6ea84414dafdbd39"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/tooltip.tsx": {
+    "mtime": 1783960912.6673439,
+    "ast_hash": "0938cd8c69f39046e757e4ce20475674",
+    "semantic_hash": "0938cd8c69f39046e757e4ce20475674"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/use-mobile.ts": {
+    "mtime": 1783960912.6673439,
+    "ast_hash": "b427d228366c1d3de5167763495116e3",
+    "semantic_hash": "b427d228366c1d3de5167763495116e3"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/components/ui/utils.ts": {
+    "mtime": 1783960912.6673439,
+    "ast_hash": "e3f848f1b39f863e6164cf58b5a8e752",
+    "semantic_hash": "e3f848f1b39f863e6164cf58b5a8e752"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/contexts/AuthContext.tsx": {
+    "mtime": 1783960912.6673439,
+    "ast_hash": "01bcbff4a09ca55ed659dc3fee538823",
+    "semantic_hash": "01bcbff4a09ca55ed659dc3fee538823"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/hooks/useSEO.ts": {
+    "mtime": 1783960912.6673439,
+    "ast_hash": "019ee34eebd3e2583c6bc109b5cf8526",
+    "semantic_hash": "019ee34eebd3e2583c6bc109b5cf8526"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/main.tsx": {
+    "mtime": 1783960912.7133434,
+    "ast_hash": "b018ae99a612702762d201faea94d54c",
+    "semantic_hash": "b018ae99a612702762d201faea94d54c"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/pages/AIPropertyHubPage.tsx": {
+    "mtime": 1783960912.7133434,
+    "ast_hash": "e778891607fe9073e94034d46da7c86d",
+    "semantic_hash": "e778891607fe9073e94034d46da7c86d"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/pages/AboutUsPage.tsx": {
+    "mtime": 1783960912.7147727,
+    "ast_hash": "8942b1069024b9fc74cc14510a571e1a",
+    "semantic_hash": "8942b1069024b9fc74cc14510a571e1a"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/pages/AddPropertyPage.tsx": {
+    "mtime": 1783960912.7147727,
+    "ast_hash": "68da25c00f480e92f85f77de08fb149a",
+    "semantic_hash": "68da25c00f480e92f85f77de08fb149a"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/pages/ContactPage.tsx": {
+    "mtime": 1783960912.7147727,
+    "ast_hash": "93b5e5ec719e47dd6de3946f671a1f87",
+    "semantic_hash": "93b5e5ec719e47dd6de3946f671a1f87"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/pages/DashboardPage.tsx": {
+    "mtime": 1783960912.7147727,
+    "ast_hash": "05147ccb42edccc4dcda3f1c189cfd78",
+    "semantic_hash": "05147ccb42edccc4dcda3f1c189cfd78"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/pages/ForgotPasswordPage.tsx": {
+    "mtime": 1783960912.7147727,
+    "ast_hash": "03582991ebebe1c2da8d4ec18293d54d",
+    "semantic_hash": "03582991ebebe1c2da8d4ec18293d54d"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/pages/HomePage.tsx": {
+    "mtime": 1783960912.7147727,
+    "ast_hash": "c69506e8934f5c7f6e658c42d2feea22",
+    "semantic_hash": "c69506e8934f5c7f6e658c42d2feea22"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/pages/MyListingsPage.tsx": {
+    "mtime": 1783960912.7147727,
+    "ast_hash": "c6c0e825f372dd9a1822e482cc066076",
+    "semantic_hash": "c6c0e825f372dd9a1822e482cc066076"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/pages/PropertiesPage.tsx": {
+    "mtime": 1783960912.7147727,
+    "ast_hash": "c72439b2ce8bf075c4c0a17215eb1944",
+    "semantic_hash": "c72439b2ce8bf075c4c0a17215eb1944"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/pages/PropertyDetailsPage.tsx": {
+    "mtime": 1783960912.7147727,
+    "ast_hash": "e0fe3a0bf0b18df62f696ad15229468b",
+    "semantic_hash": "e0fe3a0bf0b18df62f696ad15229468b"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/pages/ResetPasswordPage.tsx": {
+    "mtime": 1783960912.7147727,
+    "ast_hash": "ef79bc024c06ee79ce7e333a8b364f51",
+    "semantic_hash": "ef79bc024c06ee79ce7e333a8b364f51"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/pages/SignInPage.tsx": {
+    "mtime": 1783960912.7147727,
+    "ast_hash": "c80e333538be0b409b51aa26ada8f2e0",
+    "semantic_hash": "c80e333538be0b409b51aa26ada8f2e0"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/pages/SignUpPage.tsx": {
+    "mtime": 1783960912.7147727,
+    "ast_hash": "22cd598c964c777bea94f0522cf18fef",
+    "semantic_hash": "22cd598c964c777bea94f0522cf18fef"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/pages/VerifyEmailPage.tsx": {
+    "mtime": 1783960912.7147727,
+    "ast_hash": "b8b8535752a089287d3c97523d0e2aa9",
+    "semantic_hash": "b8b8535752a089287d3c97523d0e2aa9"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/services/api.ts": {
+    "mtime": 1783960912.7147727,
+    "ast_hash": "53787f2bca72445b589b93b8f8f53a83",
+    "semantic_hash": "53787f2bca72445b589b93b8f8f53a83"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/utils/formatPrice.ts": {
+    "mtime": 1783960912.7159338,
+    "ast_hash": "03981f7eb346782f5830daeffa50e726",
+    "semantic_hash": "03981f7eb346782f5830daeffa50e726"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/vite-env.d.ts": {
+    "mtime": 1783960912.7159338,
+    "ast_hash": "005bb67381cc2fe731de3cc14042a735",
+    "semantic_hash": "005bb67381cc2fe731de3cc14042a735"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/tsconfig.json": {
+    "mtime": 1783960912.7159338,
+    "ast_hash": "9ffc45350aadc3e45fe1d74cf039aa0b",
+    "semantic_hash": "9ffc45350aadc3e45fe1d74cf039aa0b"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/vercel.json": {
+    "mtime": 1783960912.7159338,
+    "ast_hash": "ebfd70493ec442b9ecade5702ea14b4f",
+    "semantic_hash": "ebfd70493ec442b9ecade5702ea14b4f"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/vite.config.ts": {
+    "mtime": 1783960912.7159338,
+    "ast_hash": "6ddcaf597bed6726ac94b0d9c1c3022b",
+    "semantic_hash": "6ddcaf597bed6726ac94b0d9c1c3022b"
+  },
+  "/home/habib/workspace/Real-Estate-Website/shared/utils/formatPrice.ts": {
+    "mtime": 1783960912.716233,
+    "ast_hash": "03981f7eb346782f5830daeffa50e726",
+    "semantic_hash": "03981f7eb346782f5830daeffa50e726"
+  },
+  "/home/habib/workspace/Real-Estate-Website/shared/utils/index.ts": {
+    "mtime": 1783960912.7162833,
+    "ast_hash": "cf75dbaa726fc7fe0747de4fcfd05cde",
+    "semantic_hash": "cf75dbaa726fc7fe0747de4fcfd05cde"
+  },
+  "/home/habib/workspace/Real-Estate-Website/.github/ISSUE_TEMPLATE/bug_report.md": {
+    "mtime": 1783960912.5055618,
+    "ast_hash": "8a077089ad17f5270a04c51c1b2b899b",
+    "semantic_hash": "8a077089ad17f5270a04c51c1b2b899b"
+  },
+  "/home/habib/workspace/Real-Estate-Website/.github/ISSUE_TEMPLATE/feature_request.md": {
+    "mtime": 1783960912.5058537,
+    "ast_hash": "7e3c50b845cb47ae237c35c0c40c4d9c",
+    "semantic_hash": "7e3c50b845cb47ae237c35c0c40c4d9c"
+  },
+  "/home/habib/workspace/Real-Estate-Website/.github/PULL_REQUEST_TEMPLATE.md": {
+    "mtime": 1783960912.5058537,
+    "ast_hash": "a38a972e18d028405d0e4d70edbc5c17",
+    "semantic_hash": "a38a972e18d028405d0e4d70edbc5c17"
+  },
+  "/home/habib/workspace/Real-Estate-Website/.github/workflows/deploy-backend.yml": {
+    "mtime": 1783960912.5058537,
+    "ast_hash": "fdf7402232b7e5a57d385e66b5b49924",
+    "semantic_hash": "fdf7402232b7e5a57d385e66b5b49924"
+  },
+  "/home/habib/workspace/Real-Estate-Website/ARCHITECTURE_ISSUES.md": {
+    "mtime": 1783960912.507345,
+    "ast_hash": "b668fd81355e5bd53ee2501e8350757f",
+    "semantic_hash": "b668fd81355e5bd53ee2501e8350757f"
+  },
+  "/home/habib/workspace/Real-Estate-Website/CLAUDE.md": {
+    "mtime": 1783960912.507345,
+    "ast_hash": "b388111c59276d496d38ec4c50730a4c",
+    "semantic_hash": "b388111c59276d496d38ec4c50730a4c"
+  },
+  "/home/habib/workspace/Real-Estate-Website/CODE_OF_CONDUCT.md": {
+    "mtime": 1783960912.508345,
+    "ast_hash": "14d64fb7f3679b12d05fc8393f755987",
+    "semantic_hash": "14d64fb7f3679b12d05fc8393f755987"
+  },
+  "/home/habib/workspace/Real-Estate-Website/CONTRIBUTING.md": {
+    "mtime": 1783960912.508345,
+    "ast_hash": "eaccc2a7eea74a93ba750d5c577b45a7",
+    "semantic_hash": "eaccc2a7eea74a93ba750d5c577b45a7"
+  },
+  "/home/habib/workspace/Real-Estate-Website/README.md": {
+    "mtime": 1783960912.5933442,
+    "ast_hash": "4a016227ad0fd97cc3d4ed536a8553b1",
+    "semantic_hash": "4a016227ad0fd97cc3d4ed536a8553b1"
+  },
+  "/home/habib/workspace/Real-Estate-Website/SECURITY.md": {
+    "mtime": 1783960912.5933442,
+    "ast_hash": "9b630d5764f0d622ff9fbf2339188414",
+    "semantic_hash": "9b630d5764f0d622ff9fbf2339188414"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/README.md": {
+    "mtime": 1783960912.5943558,
+    "ast_hash": "8a6f32eb523b59d561eb3101494f5130",
+    "semantic_hash": "8a6f32eb523b59d561eb3101494f5130"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/docker-compose.yml": {
+    "mtime": 1783960912.5943558,
+    "ast_hash": "0de667cb0267348ede7ca369e5ff260e",
+    "semantic_hash": "0de667cb0267348ede7ca369e5ff260e"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/index.html": {
+    "mtime": 1783960912.5943558,
+    "ast_hash": "04e1478a9dcb62bf005c2d417aa3593c",
+    "semantic_hash": "04e1478a9dcb62bf005c2d417aa3593c"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/render.yaml": {
+    "mtime": 1783960912.5943558,
+    "ast_hash": "e4597ce881719aa5a611bde4984045a4",
+    "semantic_hash": "e4597ce881719aa5a611bde4984045a4"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/README.md": {
+    "mtime": 1783960912.5984285,
+    "ast_hash": "dd4d5a01d8aadec2b202b1e92fe61bb2",
+    "semantic_hash": "dd4d5a01d8aadec2b202b1e92fe61bb2"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/docker-compose.yml": {
+    "mtime": 1783960912.5990527,
+    "ast_hash": "08b20294b39708e71460206e6af5d3e5",
+    "semantic_hash": "08b20294b39708e71460206e6af5d3e5"
+  },
+  "/home/habib/workspace/Real-Estate-Website/backend/render.yaml": {
+    "mtime": 1783960912.6003442,
+    "ast_hash": "a363037c49fcbe843917d7cca1eff940",
+    "semantic_hash": "a363037c49fcbe843917d7cca1eff940"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/frontend-design/LICENSE.txt": {
+    "mtime": 1783960912.6032014,
+    "ast_hash": "29256199be2a609aac596980ffc11996",
+    "semantic_hash": "29256199be2a609aac596980ffc11996"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/frontend-design/SKILL.md": {
+    "mtime": 1783960912.6033635,
+    "ast_hash": "400c8b8231420f30b48aed0a6f37df9f",
+    "semantic_hash": "400c8b8231420f30b48aed0a6f37df9f"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/SKILL.md": {
+    "mtime": 1783960912.6033635,
+    "ast_hash": "88f440f1284b19639d35439684a643f4",
+    "semantic_hash": "88f440f1284b19639d35439684a643f4"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/3d.md": {
+    "mtime": 1783960912.6034663,
+    "ast_hash": "106c8921e5cf97267f127d17802fe2f8",
+    "semantic_hash": "106c8921e5cf97267f127d17802fe2f8"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/animations.md": {
+    "mtime": 1783960912.6035302,
+    "ast_hash": "91684f8939fe80355e27c659f960633b",
+    "semantic_hash": "91684f8939fe80355e27c659f960633b"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/assets.md": {
+    "mtime": 1783960912.6035302,
+    "ast_hash": "5d684f39c2104ae7421740b1587538a4",
+    "semantic_hash": "5d684f39c2104ae7421740b1587538a4"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/audio-visualization.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "62c70158c2f57695fbfcc6552d485c93",
+    "semantic_hash": "62c70158c2f57695fbfcc6552d485c93"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/audio.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "7882f9086ad1ed65d40c7bb09fa61911",
+    "semantic_hash": "7882f9086ad1ed65d40c7bb09fa61911"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/calculate-metadata.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "60c024a771587b7218277e8353d612f3",
+    "semantic_hash": "60c024a771587b7218277e8353d612f3"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/can-decode.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "230ee7d63f04af264bf4e82ac7eb1a35",
+    "semantic_hash": "230ee7d63f04af264bf4e82ac7eb1a35"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/charts.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "18ee9bdbd13abe09c23e7a8a31bcaf62",
+    "semantic_hash": "18ee9bdbd13abe09c23e7a8a31bcaf62"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/compositions.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "c4aabe275b9b7502ef210a192c59562e",
+    "semantic_hash": "c4aabe275b9b7502ef210a192c59562e"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/display-captions.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "1841269711eb1dcea20a5a2f578c2852",
+    "semantic_hash": "1841269711eb1dcea20a5a2f578c2852"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/extract-frames.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "8af1282719f58d1d9b9bad4e7d222351",
+    "semantic_hash": "8af1282719f58d1d9b9bad4e7d222351"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/ffmpeg.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "5b5158309ef42c5fb974f730959525e3",
+    "semantic_hash": "5b5158309ef42c5fb974f730959525e3"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/fonts.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "79d1b8fe16fa081cb0743ccd5c2b20a6",
+    "semantic_hash": "79d1b8fe16fa081cb0743ccd5c2b20a6"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/get-audio-duration.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "35415ede0f8e13892ade5f157de7935c",
+    "semantic_hash": "35415ede0f8e13892ade5f157de7935c"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/get-video-dimensions.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "f9fb42a53589952580dfce643960f536",
+    "semantic_hash": "f9fb42a53589952580dfce643960f536"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/get-video-duration.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "9242ed2c997f6d4b3c638e8c98a88557",
+    "semantic_hash": "9242ed2c997f6d4b3c638e8c98a88557"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/gifs.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "ffa640f7490d839d8913970432895893",
+    "semantic_hash": "ffa640f7490d839d8913970432895893"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/images.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "9cdc5dd89c8585cf17c007a087f406dc",
+    "semantic_hash": "9cdc5dd89c8585cf17c007a087f406dc"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/import-srt-captions.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "4407a0791b9776587ae201a00a5a366d",
+    "semantic_hash": "4407a0791b9776587ae201a00a5a366d"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/light-leaks.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "d2b46e159f19163d72955fe89373fd48",
+    "semantic_hash": "d2b46e159f19163d72955fe89373fd48"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/lottie.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "031738470e6efcbea966a547ff5a0435",
+    "semantic_hash": "031738470e6efcbea966a547ff5a0435"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/maps.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "55c117ce035e392ae85c70d4b888ff9f",
+    "semantic_hash": "55c117ce035e392ae85c70d4b888ff9f"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/measuring-dom-nodes.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "075210f0388165cb4bf02a633368f5d4",
+    "semantic_hash": "075210f0388165cb4bf02a633368f5d4"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/measuring-text.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "7ce16815edb752cb6e47444199f9b358",
+    "semantic_hash": "7ce16815edb752cb6e47444199f9b358"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/parameters.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "479ff61d9d3beb96e793e8657f5f0bf0",
+    "semantic_hash": "479ff61d9d3beb96e793e8657f5f0bf0"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/sequencing.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "9f2b8534283f0682183588ebe16d19b7",
+    "semantic_hash": "9f2b8534283f0682183588ebe16d19b7"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/sfx.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "f65f919f2d0e6cdb8ecc85f6be371db6",
+    "semantic_hash": "f65f919f2d0e6cdb8ecc85f6be371db6"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/subtitles.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "a2e387c99b6ef13efccac244b4370483",
+    "semantic_hash": "a2e387c99b6ef13efccac244b4370483"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/tailwind.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "832040c4ada8ed81665c39b1bc3a9bc6",
+    "semantic_hash": "832040c4ada8ed81665c39b1bc3a9bc6"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/text-animations.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "988097a225b964e9e8397317ba9d1100",
+    "semantic_hash": "988097a225b964e9e8397317ba9d1100"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/timing.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "e6a852e2a87da7f7117f8658493b3ade",
+    "semantic_hash": "e6a852e2a87da7f7117f8658493b3ade"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/transcribe-captions.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "ccc2ae6b2dcb7a813ef0197d8a7e742c",
+    "semantic_hash": "ccc2ae6b2dcb7a813ef0197d8a7e742c"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/transitions.md": {
+    "mtime": 1783960912.6036756,
+    "ast_hash": "9fd6e0cdc93ecd2e8b0b7c9bc08192e1",
+    "semantic_hash": "9fd6e0cdc93ecd2e8b0b7c9bc08192e1"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/transparent-videos.md": {
+    "mtime": 1783960912.6043441,
+    "ast_hash": "011ecbd8c3a832584d52f995bb95b760",
+    "semantic_hash": "011ecbd8c3a832584d52f995bb95b760"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/trimming.md": {
+    "mtime": 1783960912.6043441,
+    "ast_hash": "6f8bbe4b1bbb4c7cb54a47413be120cb",
+    "semantic_hash": "6f8bbe4b1bbb4c7cb54a47413be120cb"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/videos.md": {
+    "mtime": 1783960912.6043441,
+    "ast_hash": "9217da2638da0db0c5c4e8194de9f8d3",
+    "semantic_hash": "9217da2638da0db0c5c4e8194de9f8d3"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/remotion-best-practices/rules/voiceover.md": {
+    "mtime": 1783960912.6043441,
+    "ast_hash": "861eff078ea834331a13c3b53ae44706",
+    "semantic_hash": "861eff078ea834331a13c3b53ae44706"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/.agents/skills/ui-ux-pro-max/SKILL.md": {
+    "mtime": 1783960912.6043441,
+    "ast_hash": "6d2e194aaf57b2489131b77c76508921",
+    "semantic_hash": "6d2e194aaf57b2489131b77c76508921"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/README.md": {
+    "mtime": 1783960912.6193442,
+    "ast_hash": "25a47f2e25e444462bfcb566ec962a36",
+    "semantic_hash": "25a47f2e25e444462bfcb566ec962a36"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/index.html": {
+    "mtime": 1783960912.6193442,
+    "ast_hash": "45d7338ab990a432dc84902e802d9262",
+    "semantic_hash": "45d7338ab990a432dc84902e802d9262"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/public/llms.txt": {
+    "mtime": 1783960912.6233442,
+    "ast_hash": "4feb9bbba151a0b798f7810247bf36b8",
+    "semantic_hash": "4feb9bbba151a0b798f7810247bf36b8"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/public/robots.txt": {
+    "mtime": 1783960912.6303442,
+    "ast_hash": "9bffd09db6ea4820d9d4b21ba5d8dd4e",
+    "semantic_hash": "9bffd09db6ea4820d9d4b21ba5d8dd4e"
+  },
+  "/home/habib/workspace/Real-Estate-Website/Image/Admin_dashboard.png": {
+    "mtime": 1783960912.5203447,
+    "ast_hash": "c0634ad2d683c2f389f4c77e3f413be3",
+    "semantic_hash": "c0634ad2d683c2f389f4c77e3f413be3"
+  },
+  "/home/habib/workspace/Real-Estate-Website/Image/Ai_hub_location_trends.png": {
+    "mtime": 1783960912.5363448,
+    "ast_hash": "9e63504a820069c847e136c9cc279838",
+    "semantic_hash": "9e63504a820069c847e136c9cc279838"
+  },
+  "/home/habib/workspace/Real-Estate-Website/Image/Ai_hub_property_result.png": {
+    "mtime": 1783960912.5513446,
+    "ast_hash": "15ebb46de0733a042d336bb4188bebe9",
+    "semantic_hash": "15ebb46de0733a042d336bb4188bebe9"
+  },
+  "/home/habib/workspace/Real-Estate-Website/Image/Ai_hub_trends.png": {
+    "mtime": 1783960912.5583446,
+    "ast_hash": "49fbea61e6e35062b31fa3710360e73e",
+    "semantic_hash": "49fbea61e6e35062b31fa3710360e73e"
+  },
+  "/home/habib/workspace/Real-Estate-Website/Image/Home_page.png": {
+    "mtime": 1783960912.5753443,
+    "ast_hash": "fc5108da4a9997f8d9556cb1b83ce17d",
+    "semantic_hash": "fc5108da4a9997f8d9556cb1b83ce17d"
+  },
+  "/home/habib/workspace/Real-Estate-Website/Image/Property_page.png": {
+    "mtime": 1783960912.5873444,
+    "ast_hash": "864173b4cd096d2d538c03b136575250",
+    "semantic_hash": "864173b4cd096d2d538c03b136575250"
+  },
+  "/home/habib/workspace/Real-Estate-Website/Image/User_dashboard.png": {
+    "mtime": 1783960912.5923443,
+    "ast_hash": "8dc1853b663db24f941f11dd069808a0",
+    "semantic_hash": "8dc1853b663db24f941f11dd069808a0"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/public/vite.svg": {
+    "mtime": 1783960912.5943558,
+    "ast_hash": "8e3a10e157f75ada21ab742c022d5430",
+    "semantic_hash": "8e3a10e157f75ada21ab742c022d5430"
+  },
+  "/home/habib/workspace/Real-Estate-Website/admin/src/assets/administrator.png": {
+    "mtime": 1783960912.5956867,
+    "ast_hash": "b5f46024f59294b4c300e9a64d2a34cd",
+    "semantic_hash": "b5f46024f59294b4c300e9a64d2a34cd"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/Assets/Landscape_logo.png": {
+    "mtime": 1783960912.6093442,
+    "ast_hash": "4b5f0b7121f437685d74866d30432332",
+    "semantic_hash": "4b5f0b7121f437685d74866d30432332"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/Assets/Logo.svg": {
+    "mtime": 1783960912.6143441,
+    "ast_hash": "f9ad471687ccf2e81cc2cca71f6d54c6",
+    "semantic_hash": "f9ad471687ccf2e81cc2cca71f6d54c6"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/Assets/Logo_new.png": {
+    "mtime": 1783960912.615344,
+    "ast_hash": "102b65eea791c7c4461af0c8b461273b",
+    "semantic_hash": "102b65eea791c7c4461af0c8b461273b"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/Assets/Open Graph (OG) image.png": {
+    "mtime": 1783960912.6173441,
+    "ast_hash": "3db526783494e2f1469f2bf958c089ad",
+    "semantic_hash": "3db526783494e2f1469f2bf958c089ad"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/Assets/favicons/android-chrome-192x192.png": {
+    "mtime": 1783960912.6173441,
+    "ast_hash": "08c1df3fdaf48ce63d3a2d9b78e44784",
+    "semantic_hash": "08c1df3fdaf48ce63d3a2d9b78e44784"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/Assets/favicons/android-chrome-512x512.png": {
+    "mtime": 1783960912.618344,
+    "ast_hash": "5bcb40db9428a203b20f7abff58b115a",
+    "semantic_hash": "5bcb40db9428a203b20f7abff58b115a"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/Assets/favicons/apple-touch-icon-180x180.png": {
+    "mtime": 1783960912.618344,
+    "ast_hash": "b48cc24956f1802f5518cf6eeaa46620",
+    "semantic_hash": "b48cc24956f1802f5518cf6eeaa46620"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/Assets/favicons/apple-touch-icon.png": {
+    "mtime": 1783960912.618344,
+    "ast_hash": "b48cc24956f1802f5518cf6eeaa46620",
+    "semantic_hash": "b48cc24956f1802f5518cf6eeaa46620"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/Assets/favicons/favicon-16x16.png": {
+    "mtime": 1783960912.618344,
+    "ast_hash": "c3406d3b1655f5e85072c03409612674",
+    "semantic_hash": "c3406d3b1655f5e85072c03409612674"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/Assets/favicons/favicon-32x32.png": {
+    "mtime": 1783960912.618344,
+    "ast_hash": "e5277b7537951e74f9de6e20c7652558",
+    "semantic_hash": "e5277b7537951e74f9de6e20c7652558"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/Assets/favicons/favicon-48x48.png": {
+    "mtime": 1783960912.618344,
+    "ast_hash": "f5dadd7d02d48312d5e63988120d615a",
+    "semantic_hash": "f5dadd7d02d48312d5e63988120d615a"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/public/android-chrome-192x192.png": {
+    "mtime": 1783960912.6203442,
+    "ast_hash": "08c1df3fdaf48ce63d3a2d9b78e44784",
+    "semantic_hash": "08c1df3fdaf48ce63d3a2d9b78e44784"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/public/android-chrome-512x512.png": {
+    "mtime": 1783960912.621981,
+    "ast_hash": "5bcb40db9428a203b20f7abff58b115a",
+    "semantic_hash": "5bcb40db9428a203b20f7abff58b115a"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/public/apple-touch-icon-180x180.png": {
+    "mtime": 1783960912.621981,
+    "ast_hash": "b48cc24956f1802f5518cf6eeaa46620",
+    "semantic_hash": "b48cc24956f1802f5518cf6eeaa46620"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/public/apple-touch-icon.png": {
+    "mtime": 1783960912.621981,
+    "ast_hash": "b48cc24956f1802f5518cf6eeaa46620",
+    "semantic_hash": "b48cc24956f1802f5518cf6eeaa46620"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/public/favicon-16x16.png": {
+    "mtime": 1783960912.621981,
+    "ast_hash": "c3406d3b1655f5e85072c03409612674",
+    "semantic_hash": "c3406d3b1655f5e85072c03409612674"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/public/favicon-32x32.png": {
+    "mtime": 1783960912.621981,
+    "ast_hash": "e5277b7537951e74f9de6e20c7652558",
+    "semantic_hash": "e5277b7537951e74f9de6e20c7652558"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/public/favicon-48x48.png": {
+    "mtime": 1783960912.621981,
+    "ast_hash": "f5dadd7d02d48312d5e63988120d615a",
+    "semantic_hash": "f5dadd7d02d48312d5e63988120d615a"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/public/landscape-logo.png": {
+    "mtime": 1783960912.622344,
+    "ast_hash": "4b5f0b7121f437685d74866d30432332",
+    "semantic_hash": "4b5f0b7121f437685d74866d30432332"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/public/logo.png": {
+    "mtime": 1783960912.6233442,
+    "ast_hash": "102b65eea791c7c4461af0c8b461273b",
+    "semantic_hash": "102b65eea791c7c4461af0c8b461273b"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/public/logo.svg": {
+    "mtime": 1783960912.628344,
+    "ast_hash": "f9ad471687ccf2e81cc2cca71f6d54c6",
+    "semantic_hash": "f9ad471687ccf2e81cc2cca71f6d54c6"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/public/og-image.png": {
+    "mtime": 1783960912.6303442,
+    "ast_hash": "3db526783494e2f1469f2bf958c089ad",
+    "semantic_hash": "3db526783494e2f1469f2bf958c089ad"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/03e474a98f6e764aacc64b43c3e48356971ff3a3.png": {
+    "mtime": 1783960912.6320672,
+    "ast_hash": "c68772d72850c6df6e2b35c8b6e89f6c",
+    "semantic_hash": "c68772d72850c6df6e2b35c8b6e89f6c"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/082746baf87ac9febf6d64c4475f8fbd2e6ad413.png": {
+    "mtime": 1783960912.6322134,
+    "ast_hash": "0005f1fa1aa73ee2871f8682f3b621c0",
+    "semantic_hash": "0005f1fa1aa73ee2871f8682f3b621c0"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/0ac2aac1d5782c9f58012c91292cebbd2f58823f.png": {
+    "mtime": 1783960912.632344,
+    "ast_hash": "54d9d38c2b7cbbb97b08ee9f4a17ce0a",
+    "semantic_hash": "54d9d38c2b7cbbb97b08ee9f4a17ce0a"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/244ba04f718721cf3d4c6cf5a0a95127fb337f25.png": {
+    "mtime": 1783960912.633344,
+    "ast_hash": "9ad5165ade79ce6998fa7e31ff249608",
+    "semantic_hash": "9ad5165ade79ce6998fa7e31ff249608"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/2a3dccbf4a9e883cdf0537185cea47d77823ce77.png": {
+    "mtime": 1783960912.634344,
+    "ast_hash": "466c44196a957dfcdbb9b3f412c98389",
+    "semantic_hash": "466c44196a957dfcdbb9b3f412c98389"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/333d73e50b3669fdf09ae2320e4fa4741eed9141.png": {
+    "mtime": 1783960912.635344,
+    "ast_hash": "ea919db71078a74ce2deca491b5eb821",
+    "semantic_hash": "ea919db71078a74ce2deca491b5eb821"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/366ff2f8c98de25f7178a9ff1043eb8fc38b734c.png": {
+    "mtime": 1783960912.635344,
+    "ast_hash": "bd2ce940ffd8f9d0afccd4b0a88934c8",
+    "semantic_hash": "bd2ce940ffd8f9d0afccd4b0a88934c8"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/3861de0dfa70cf81927c88a89c5187fde092a40e.png": {
+    "mtime": 1783960912.635344,
+    "ast_hash": "eadfc7fcdc414b2d7d04932de04c0a39",
+    "semantic_hash": "eadfc7fcdc414b2d7d04932de04c0a39"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/39894409ad00335f3fd70827cc1a74672e6ecfb4.png": {
+    "mtime": 1783960912.637344,
+    "ast_hash": "cd159d5436622484b5324bf6cc9e8f7c",
+    "semantic_hash": "cd159d5436622484b5324bf6cc9e8f7c"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/42dfd7609452010bef6f2766a7a8d27d71c6dd29.png": {
+    "mtime": 1783960912.638344,
+    "ast_hash": "c310cf2150dd8f806d4d04c18c28b523",
+    "semantic_hash": "c310cf2150dd8f806d4d04c18c28b523"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/4b3f246e5a271b33ca44c08198d162df4d378874.png": {
+    "mtime": 1783960912.640344,
+    "ast_hash": "c3b56bf68d1a9b1ac05ddfb029d3315d",
+    "semantic_hash": "c3b56bf68d1a9b1ac05ddfb029d3315d"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/511468ad78611101c83fb574ac69abf645915d8e.png": {
+    "mtime": 1783960912.640344,
+    "ast_hash": "a91ec9b81f9c851a8099bca42e7f8b20",
+    "semantic_hash": "a91ec9b81f9c851a8099bca42e7f8b20"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/54618d9b09c466f1b727cc801e77481a9d068873.png": {
+    "mtime": 1783960912.640344,
+    "ast_hash": "a8e7f6f866b28f128c0265515ec42c90",
+    "semantic_hash": "a8e7f6f866b28f128c0265515ec42c90"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/56c4d2a215c85147d1d668b65eba0f2ab56221d3.png": {
+    "mtime": 1783960912.641344,
+    "ast_hash": "8028a3f204218522bba0c6ecab678158",
+    "semantic_hash": "8028a3f204218522bba0c6ecab678158"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/5b46ab1922789ca960a5ab56eee1fe3f2aca738c.png": {
+    "mtime": 1783960912.642344,
+    "ast_hash": "b7405e3db83e63558a6ac2c39c3f927b",
+    "semantic_hash": "b7405e3db83e63558a6ac2c39c3f927b"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/5c4e2d2dae9814f3d984fbfa7e61869109dd4ac3.png": {
+    "mtime": 1783960912.643344,
+    "ast_hash": "2b5538482e871a45a719323f007a99e9",
+    "semantic_hash": "2b5538482e871a45a719323f007a99e9"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/5c6695a105e7142d1ea47d77cef82955382ecf0b.png": {
+    "mtime": 1783960912.6443439,
+    "ast_hash": "9cb375bc252df473a390da4ac6988675",
+    "semantic_hash": "9cb375bc252df473a390da4ac6988675"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/609a4cc98ce45ee20e31b2bfbda271ff612ffff1.png": {
+    "mtime": 1783960912.645344,
+    "ast_hash": "14793f3e76e315b3ad54a262831cd635",
+    "semantic_hash": "14793f3e76e315b3ad54a262831cd635"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/6dfb92d1c3f953dfae4b1709649c2bb328677d55.png": {
+    "mtime": 1783960912.646344,
+    "ast_hash": "4be759c61e9fcd307fe8f267b13c44fe",
+    "semantic_hash": "4be759c61e9fcd307fe8f267b13c44fe"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/70f9d5ae9a841a46a2ae6faa433f29849db88293.png": {
+    "mtime": 1783960912.646344,
+    "ast_hash": "5dc54bea9c6f08358e699cb4699e5a99",
+    "semantic_hash": "5dc54bea9c6f08358e699cb4699e5a99"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/7248051bc3ccf5d94aa8ad180089fe4bc64d9ea4.png": {
+    "mtime": 1783960912.646344,
+    "ast_hash": "795da8d294bfb0105a40dbba56f838ae",
+    "semantic_hash": "795da8d294bfb0105a40dbba56f838ae"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/766f948c02e128d9d7bbca128f4092718dfcd462.png": {
+    "mtime": 1783960912.6473439,
+    "ast_hash": "0fccd3552a04adb0d8f223addb14e793",
+    "semantic_hash": "0fccd3552a04adb0d8f223addb14e793"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/7eb15d67fab6876e2b15f7bb4700f01155292308.png": {
+    "mtime": 1783960912.6473439,
+    "ast_hash": "b363f6568b0fbda7c823ef6357acdbdf",
+    "semantic_hash": "b363f6568b0fbda7c823ef6357acdbdf"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/7f299a42b05ec31e07da6b281f0b0bfa090e9745.png": {
+    "mtime": 1783960912.648344,
+    "ast_hash": "b02490b8d99539f5aee1381db13590b4",
+    "semantic_hash": "b02490b8d99539f5aee1381db13590b4"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/8cab2b50b8d53c9ef1b7775d552b1852b9a4d2af.png": {
+    "mtime": 1783960912.648344,
+    "ast_hash": "2d14e4635947abf9e4f5793e56c6772c",
+    "semantic_hash": "2d14e4635947abf9e4f5793e56c6772c"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/8cf333f1352e4bac98718aba8de9daeacb604329.png": {
+    "mtime": 1783960912.648344,
+    "ast_hash": "539d679beb7262c14995fe14bcafd0fa",
+    "semantic_hash": "539d679beb7262c14995fe14bcafd0fa"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/8d5c5316e2fa6ebb96d458b3e41bb280bfa176e9.png": {
+    "mtime": 1783960912.649344,
+    "ast_hash": "80c0081284af74db924495aefe4ae845",
+    "semantic_hash": "80c0081284af74db924495aefe4ae845"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/8d96bc711f0882781b1d7150beb7c69977023eed.png": {
+    "mtime": 1783960912.649344,
+    "ast_hash": "18beaf05ef33f7bbb04f114e091d2c79",
+    "semantic_hash": "18beaf05ef33f7bbb04f114e091d2c79"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/96c5f1c3e8d2396a5894a76891c78fe66933856e.png": {
+    "mtime": 1783960912.6513438,
+    "ast_hash": "885e6dbfe045408b0b3434cf499fedcd",
+    "semantic_hash": "885e6dbfe045408b0b3434cf499fedcd"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/a6d164ae2ed14d3f0ec0a7113eec09ac68c6c13d.png": {
+    "mtime": 1783960912.652344,
+    "ast_hash": "47a0f9aee0d5439e724e8c35c208b110",
+    "semantic_hash": "47a0f9aee0d5439e724e8c35c208b110"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/a7676918e1dc434feaadab5681b847444351d062.png": {
+    "mtime": 1783960912.652344,
+    "ast_hash": "a87926774455b3855af7e256537fca05",
+    "semantic_hash": "a87926774455b3855af7e256537fca05"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/af88e5c73e9d34c671a7ed099c0628c249dfd9e2.png": {
+    "mtime": 1783960912.652344,
+    "ast_hash": "9a942045ec3f115dae872c3be6b3a047",
+    "semantic_hash": "9a942045ec3f115dae872c3be6b3a047"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/b1a565d9d032dfd6830213b9c113fc73dc10dd77.png": {
+    "mtime": 1783960912.652344,
+    "ast_hash": "03b199d3873d7c70f50e4d418eb43b68",
+    "semantic_hash": "03b199d3873d7c70f50e4d418eb43b68"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/b2866cfb4b74e495be20e5afac43dc7fed34ccd0.png": {
+    "mtime": 1783960912.652344,
+    "ast_hash": "7b8193c277f67d3da3afbe41c25187b9",
+    "semantic_hash": "7b8193c277f67d3da3afbe41c25187b9"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/b64d737b52e0d243fffd43075ba5c21a13e33660.png": {
+    "mtime": 1783960912.6543438,
+    "ast_hash": "e94d2ee9050315739a0b3d38900ae353",
+    "semantic_hash": "e94d2ee9050315739a0b3d38900ae353"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/b81f3577d767501097c3b62ea1828eadb88316c0.png": {
+    "mtime": 1783960912.6553438,
+    "ast_hash": "8f18d407ca5862c5994ffd421e356936",
+    "semantic_hash": "8f18d407ca5862c5994ffd421e356936"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/bdc64225a0858ee9217db7ab86b445e5b51f2b09.png": {
+    "mtime": 1783960912.656344,
+    "ast_hash": "506e390529e762125ceb3e04cfd7266e",
+    "semantic_hash": "506e390529e762125ceb3e04cfd7266e"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/bf2b3c8f8f61e1bf21b1526d2a305cdff25eb612.png": {
+    "mtime": 1783960912.6573439,
+    "ast_hash": "746156fae47630d2e44793dddc647780",
+    "semantic_hash": "746156fae47630d2e44793dddc647780"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/c1f1bae069422d1431d0336c129db1c3166693df.png": {
+    "mtime": 1783960912.6583438,
+    "ast_hash": "40d689391e3f867f8f99fe22ce43db06",
+    "semantic_hash": "40d689391e3f867f8f99fe22ce43db06"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/ce37a5525a7bff0fb3909efd87b39cca2813ccc5.png": {
+    "mtime": 1783960912.659344,
+    "ast_hash": "7fb1c51dcc1062e5b0a3e3ae094adbb3",
+    "semantic_hash": "7fb1c51dcc1062e5b0a3e3ae094adbb3"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/d23b413289754bef9a7523c003eb124078984ae1.png": {
+    "mtime": 1783960912.660344,
+    "ast_hash": "d1906d4d12902f949efd547ee53beded",
+    "semantic_hash": "d1906d4d12902f949efd547ee53beded"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/e7269897f6dcf3e047f253c3d4a21e0801bcceab.png": {
+    "mtime": 1783960912.660344,
+    "ast_hash": "cd2a76ab9a8ace17d1246a10d4a333f1",
+    "semantic_hash": "cd2a76ab9a8ace17d1246a10d4a333f1"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/e7f9c99d77810cf04ff0d3970b402b6ac010afcf.png": {
+    "mtime": 1783960912.6613438,
+    "ast_hash": "5024b71294e3afa9ac51a337bc290b40",
+    "semantic_hash": "5024b71294e3afa9ac51a337bc290b40"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/e8e7a2c7a465ad6a0709d16449ea43d4d759f6b8.png": {
+    "mtime": 1783960912.6613438,
+    "ast_hash": "b66f4d766fbcf054cf7ce3cd0a1d6e6c",
+    "semantic_hash": "b66f4d766fbcf054cf7ce3cd0a1d6e6c"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/assets/fb473a2ea94af6c95625cf0b07e50c9630b13400.png": {
+    "mtime": 1783960912.6613438,
+    "ast_hash": "96e28f6dcbaeebcdef6f6398c9fd7d07",
+    "semantic_hash": "96e28f6dcbaeebcdef6f6398c9fd7d07"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/images/AI Hub hero.jpg": {
+    "mtime": 1783960912.6693437,
+    "ast_hash": "66638cbc66fc17ae3480e5f57aa13acc",
+    "semantic_hash": "66638cbc66fc17ae3480e5f57aa13acc"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/images/Abstract architectural texture with light and shadow.png": {
+    "mtime": 1783960912.6703439,
+    "ast_hash": "546600b1266b229431d42abfddfe86c0",
+    "semantic_hash": "546600b1266b229431d42abfddfe86c0"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/images/Close up of a modern house exterior detail, wood and concrete textures.jpg": {
+    "mtime": 1783960912.6723437,
+    "ast_hash": "322ef2818bffbb7ab248513ac8fcdb0f",
+    "semantic_hash": "322ef2818bffbb7ab248513ac8fcdb0f"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/images/Coastal Retreat.jpg": {
+    "mtime": 1783960912.6743438,
+    "ast_hash": "a1250eb0420f71f9c637200809ccee3d",
+    "semantic_hash": "a1250eb0420f71f9c637200809ccee3d"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/images/Desert Oasis.jpg": {
+    "mtime": 1783960912.6773438,
+    "ast_hash": "9260e0d4e9a403451f52650f65ca5120",
+    "semantic_hash": "9260e0d4e9a403451f52650f65ca5120"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/images/Happy Homeowners_1.jpg": {
+    "mtime": 1783960912.6823437,
+    "ast_hash": "061eff4f12ad8c6484f755e0a4ca122f",
+    "semantic_hash": "061eff4f12ad8c6484f755e0a4ca122f"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/images/Happy Homeowners_2.jpg": {
+    "mtime": 1783960912.6833436,
+    "ast_hash": "450df9fb657ab5c00c51a64276ccec7a",
+    "semantic_hash": "450df9fb657ab5c00c51a64276ccec7a"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/images/Heritage section.jpg": {
+    "mtime": 1783960912.6853437,
+    "ast_hash": "5ce0e5059759c277602cade97b81fefb",
+    "semantic_hash": "5ce0e5059759c277602cade97b81fefb"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/images/Hero Section.jpg": {
+    "mtime": 1783960912.6973436,
+    "ast_hash": "c1dd9bd5b4b6d721dfe45a992200908e",
+    "semantic_hash": "c1dd9bd5b4b6d721dfe45a992200908e"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/images/Main about image.jpg": {
+    "mtime": 1783960912.7003436,
+    "ast_hash": "a691e439b4f62334ebedb6191cf77e62",
+    "semantic_hash": "a691e439b4f62334ebedb6191cf77e62"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/images/Map:Location.jpg": {
+    "mtime": 1783960912.7023435,
+    "ast_hash": "ac3cd2829f1fec7e2b8b91d9251b9a58",
+    "semantic_hash": "ac3cd2829f1fec7e2b8b91d9251b9a58"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/images/Newsletter : Abstract.jpg": {
+    "mtime": 1783960912.7033436,
+    "ast_hash": "47bfe5491ba31de66b1e5c1c4039f744",
+    "semantic_hash": "47bfe5491ba31de66b1e5c1c4039f744"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/images/Right side feature card.jpg": {
+    "mtime": 1783960912.7073436,
+    "ast_hash": "2937773922141f6e19de0dbd09a7fdfb",
+    "semantic_hash": "2937773922141f6e19de0dbd09a7fdfb"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/images/Skyline Penthouse.jpg": {
+    "mtime": 1783960912.7093434,
+    "ast_hash": "2923395debcc19058acf5d869c9636ca",
+    "semantic_hash": "2923395debcc19058acf5d869c9636ca"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/images/Team section.jpg": {
+    "mtime": 1783960912.7113435,
+    "ast_hash": "7e789372c6b913bd0c4ee7481adb88c7",
+    "semantic_hash": "7e789372c6b913bd0c4ee7481adb88c7"
+  },
+  "/home/habib/workspace/Real-Estate-Website/frontend/src/images/The Glass Pavilion.jpg": {
+    "mtime": 1783960912.7133434,
+    "ast_hash": "c636041ad9887e0c4ce9f75c98f401a6",
+    "semantic_hash": "c636041ad9887e0c4ce9f75c98f401a6"
+  }
+}
